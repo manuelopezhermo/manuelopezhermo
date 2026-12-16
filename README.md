@@ -45,7 +45,7 @@ Professional background
 
 Current projects
 
-- TCP Systems Lab — TCP communication in C, application-level protocol design and Linux kernel network stack analysis.
+- [TCP Systems Lab] (https://github.com/manuelopezhermo/tcp-systems-lab) — Cross-platform TCP communication in C, protocol design, automated testing and Linux kernel network stack analysis.
 - Linux Character Device Driver — Character device implementation, user-space communication, synchronization and kernel debugging.
 - Linux Kernel Concurrency — Producer-consumer implementation using kernel threads, linked lists, spinlocks and wait queues.
 
